@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="hy">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Իմ ժամանակը</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <main class="container">
+        <header class="hero"><small>ԱՆՁՆԱԿԱՆ ԺԱՄԱՆԱԿԱՉԱՓ</small>
+            <h1>Արմանի ժամանակը</h1>
+            <p>Դավայ Մինիոնչիկ!</p>
+        </header>
+        <img src="/static/minion.png" alt="Minion" class="minion">
+        <section class="panel timer-panel">
+            <div class="section-head">
+                <div><small>ԺԱՄԱՆԱԿԱՉԱՓ</small>
+                </div><i id="statusDot"></i>
+            </div>
+            <div class="timer"><span id="timerMain">00:00:00</span><span id="milliseconds" class="ms">.000</span></div>
+            <p id="status">Պատրաստ է</p>
+            <div class="buttons"><button id="startBtn" class="primary">Սկսել</button><button id="stopBtn"
+                    disabled>Կանգնեցնել</button></div>
+        </section>
+        <section class="stats">
+            <article class="panel"><span>Ընդհանուր ժամանակ</span><strong id="totalTime">0 րոպե</strong></article>
+            <article class="panel"><span>Չափումների քանակը</span><strong id="sessionCount">0</strong></article>
+            <article class="panel"><span>Միջին տևողություն</span><strong id="averageTime">0 րոպե</strong></article>
+        </section>
+        <section class="panel">
+            <div class="section-head chart-head">
+                <div><small>ՎԻՃԱԿԱԳՐՈՒԹՅՈՒՆ</small>
+                    <h2>Իմ առաջընթացը</h2>
+                </div>
+                <div class="switch"><button id="weekBtn" class="active">Շաբաթական</button><button
+                        id="monthBtn">Ամսական</button></div>
+            </div>
+            <div class="chart-wrap"><canvas id="timeChart"></canvas></div>
+            <p id="chartNote" class="hint">Շաբաթվա օրերի ընդհանուր ժամանակը՝ րոպեներով։</p>
+        </section>
+        <section class="panel history">
+            <div class="section-head">
+                <h2>Չափումների պատմություն</h2>
+                <div class="history-actions"><button id="refreshBtn">Թարմացնել</button><button id="deleteAllBtn"
+                        class="danger">Ջնջել ամբողջ պատմությունը</button></div>
+            </div>
+            <div id="historyList" class="history-list">Տվյալները բեռնվում են…</div>
+        </section>
+    </main>
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
