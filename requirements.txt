@@ -1,1 +1,3 @@
-fastapi\nuvicorn[standard]\nsqlalchemy\n
+fastapi
+uvicorn[standard]
+sqlalchemy
